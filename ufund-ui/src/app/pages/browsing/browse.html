@@ -1,0 +1,28 @@
+@if (userService.isAdmin()) {
+<admin-bar (reloadNeeds)="loadCupboard()" />
+}
+
+<filters (filterChanged)="applyFilter($event)" (reset)="loadCupboard()" />
+<section class="need-list-container">
+  <div class="scroll-box">
+    <div class="need-list">
+      <ng-container *ngFor="let need of cupboard">
+        <admin-need-card
+          *ngIf="userService.isAdmin(); else helperCard"
+          [need]="need"
+          (reloadNeeds)="loadCupboard()"
+        />
+
+        <ng-template #helperCard>
+          <ng-container *ngIf="userService.isHelper(); else defaultCard">
+            <helper-need-card [need]="need" />
+          </ng-container>
+
+          <ng-template #defaultCard>
+            <need-card [need]="need" />
+          </ng-template>
+        </ng-template>
+      </ng-container>
+    </div>
+  </div>
+</section>

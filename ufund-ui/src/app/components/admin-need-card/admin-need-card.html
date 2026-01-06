@@ -1,0 +1,12 @@
+<div class="row-container">
+  <section class="container">
+    <!-- Need Card -->
+    <need-card [need]="need()" />
+  </section>
+
+  <!-- Admin Side Bar -->
+  <div class="admin-bottom-bar">
+    <edit-need [need]="need()" (reloadNeeds)="handleReload()" />
+    <delete-need [need]="need()" (reloadNeeds)="handleReload()" />
+  </div>
+</div>

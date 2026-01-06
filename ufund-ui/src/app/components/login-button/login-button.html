@@ -1,0 +1,20 @@
+<section>
+  <div *ngIf="!userService.isLoggedIn(); else logoutButton">
+    <button class="login-button" routerLink="/">
+      <img class="login-icon" src="/icons/login.svg" />
+    </button>
+  </div>
+
+  <ng-template #logoutButton>
+    <div class="current-user-container">
+      <div *ngIf="userService.isLoggedIn();" class="current-user-text">
+        <p>Logged in as</p>
+        <p class="username-text">{{currentUserName}}</p>
+      </div>
+
+      <button class="logout-button" (click)="userService.logout()">
+        <img class="logout-icon" src="/icons/logout.svg" />
+      </button>
+    </div>
+  </ng-template>
+</section>

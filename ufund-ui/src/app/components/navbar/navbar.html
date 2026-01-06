@@ -1,0 +1,19 @@
+@if (!userService.isAdmin()) {
+<nav *ngIf="!hideNavbar" class="navbar">
+  <div class="left-container">
+    <button class="home-button" routerLink="/" type="button">
+      <img class="home-icon" src="/icons/home.svg" />
+    </button>
+
+    <a class="navlink" routerLink="/browse">Browse</a>
+  </div>
+
+  <div class="right-container">
+    <button class="cart-button" *ngIf="userService.isLoggedIn()" routerLink="/checkout" type="button">
+      <img class="cart-icon" src="/icons/shopping_cart.svg" />
+    </button>
+
+    <login-button />
+  </div>
+</nav>
+}

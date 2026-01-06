@@ -1,0 +1,31 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: var(--primary-color);
+  font-family: "Inter", sans-serif;
+}
+:root {
+  --primary-color: #DCE3DD;
+}
+
+input:focus {
+  outline: none;
+}
+
+/* 
+Hide input number arrows for
+Chrome, Safari, Edge, Opera 
+*/
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Hide input number arrows for Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}

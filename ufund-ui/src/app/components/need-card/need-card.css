@@ -1,0 +1,25 @@
+.need-card {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 15px 18px 15px 18px;
+  width: auto;
+  height: 156px;
+  border-radius: 8px;
+}
+
+.need-name,
+.amount-funded {
+  font-weight: 600;
+}
+
+.need-type {
+  color: #a9a9a9;
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+.progress-bar-container {
+  margin-bottom: 8px;
+}

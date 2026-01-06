@@ -1,0 +1,28 @@
+<section class="cart-item-container">
+  <div class="content-container">
+    <div class="need-container">
+      <div class="text-row">
+        <p class="need-name">{{need().name}}</p>
+        <p class="need-goal">Goal: ${{need().goal}}</p>
+      </div>
+
+      <progress-bar
+        [progress]="progress()"
+        [accumulated]="need().accumulated"
+      />
+    </div>
+
+    <div class="right-content">
+      <p>Contributing: ${{getAmountFunded(need().name)}}</p>
+      <button
+        class="delete-button"
+        type="button"
+        (click)="removeFromCart(need().name)"
+      >
+        <img src="/icons/delete.svg" />
+      </button>
+    </div>
+  </div>
+
+  <hr class="item-divider" />
+</section>

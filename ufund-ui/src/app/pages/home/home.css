@@ -1,0 +1,15 @@
+.page-layout {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  height: 100%;
+  margin-top: 40px;
+}
+
+.org-logo {
+  font-family: "Pacifico", cursive;
+  font-size: 84px;
+  color: #819a91
+}

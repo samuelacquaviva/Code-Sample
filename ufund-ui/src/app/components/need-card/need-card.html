@@ -1,0 +1,14 @@
+<section class="need-card">
+  <div>
+    <p class="need-name">{{need().name}}</p>
+    <p class="need-type">{{need().type | titlecase}}</p>
+  </div>
+
+  <div class="progress-bar-container">
+    <progress-bar
+      [progress]="progress()"
+      [accumulated]="need().accumulated"
+      [goal]="need().goal"
+    />
+  </div>
+</section>

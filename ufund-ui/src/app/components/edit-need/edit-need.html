@@ -1,0 +1,66 @@
+<!-- Edit Need Modal -->
+<modal #editNeedModal>
+  <!-- Edit Need Modal Toggler -->
+  <button
+    modal-toggle-button
+    class="edit-button"
+    type="button"
+    (click)="editNeedModal.toggleModal()"
+  >
+    <img src="/icons/edit.svg" />
+  </button>
+
+  <!-- Edit Need Modal -->
+  <div class="modal-container">
+    <!-- Modal Title -->
+    <h1 #modalTitle class="edit-need-title">Edit Need</h1>
+
+    <!-- Modal Form -->
+    <form [formGroup]="updateNeedForm">
+      <label>Name</label>
+      <input type="text" [value]="need().name" readonly #name />
+
+      <label>Type</label>
+      <select name="type" formControlName="type" [value]="need().type" #needType>
+        <option *ngFor="let key of needTypes" [value]="key">
+          {{ key | titlecase }}
+        </option>
+      </select>
+
+      <label>Accumulated</label>
+      <input type="number" formControlName="accumulated" #accumulated />
+      <p
+        class="error-text"
+        *ngIf="updateNeedForm.get('accumulated')?.invalid && updateNeedForm.get('accumulated')?.touched"
+      >
+        Must be a dollar ammount
+      </p>
+
+      <label>Goal</label>
+      <input type="number" formControlName="goal" #goal />
+      <p
+        class="error-text"
+        *ngIf="updateNeedForm.get('goal')?.invalid && updateNeedForm.get('goal')?.touched"
+      >
+        Must be a dollar ammount
+      </p>
+    </form>
+
+    <!-- Modal Footer -->
+    <div class="modal-footer">
+      <button
+        class="update-button edit-modal-button"
+        (click)="handleUpdateNeed(name.value, needType.value, accumulated.valueAsNumber, goal.valueAsNumber)"
+        [disabled]="!updateNeedForm.valid"
+      >
+        Update
+      </button>
+      <button
+        class="cancel-button edit-modal-button"
+        (click)="editNeedModal.toggleModal()"
+      >
+        Cancel
+      </button>
+    </div>
+  </div>
+</modal>

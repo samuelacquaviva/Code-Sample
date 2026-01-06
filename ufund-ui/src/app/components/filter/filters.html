@@ -1,0 +1,37 @@
+<section class="container">
+  <form class="filter-form-container" [formGroup]="filterForm">
+    <div class="drop-down-container">
+      <select name="sortBy" formControlName="sortBy">
+        <option value="" disabled>Sort By</option>
+        <option *ngFor="let key of sortBys" [value]="key">
+          {{ key | titlecase }}
+        </option>
+      </select>
+
+      <select name="type" formControlName="type">
+        <option value="" disabled>Type</option>
+        <option *ngFor="let key of sortTypes" [value]="key">
+          {{ key | titlecase }}
+        </option>
+      </select>
+
+      <select name="order" formControlName="order">
+        <option value="" disabled>Order</option>
+        <option *ngFor="let key of sortOrders" [value]="key">
+          {{ key | titlecase }}
+        </option>
+      </select>
+
+      <button class="reset-button" (click)="handleReset()">
+        <img src="/icons/reset.svg" />
+      </button>
+    </div>
+
+    <div class="search-bar-container">
+      <input class="search-bar" type="text" formControlName="search" />
+      <button class="search-button" type="button">
+        <img src="/icons/search.svg" />
+      </button>
+    </div>
+  </form>
+</section>

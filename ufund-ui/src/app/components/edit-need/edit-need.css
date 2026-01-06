@@ -1,0 +1,74 @@
+.edit-button {
+  background-color: #a7c1a8;
+  padding: 2px;
+  border-radius: 4px;
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.edit-need-title {
+  margin-bottom: 50px;
+}
+
+.modal-container {
+  width: 300px;
+  color: #819a91;
+}
+
+.modal-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+.error-text {
+  color: red;
+  font-size: small;
+}
+
+label:not(:first-child) {
+  margin-top: 16px;
+}
+
+input {
+  border: solid 2px #819a91;
+  border-radius: 8px;
+  height: 36px;
+  padding: 0px 10px;
+}
+
+select {
+  border: 2px solid #819a91;
+  background: transparent;
+  padding: 10px;
+  transition: 0.4s;
+  border-radius: 8px;
+  fill: #819a91;
+}
+
+.edit-modal-button {
+  width: 128px;
+  height: 50px;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.update-button {
+  background-color: #819a91;
+}
+
+.cancel-button {
+  background-color: #d1d8be;
+}

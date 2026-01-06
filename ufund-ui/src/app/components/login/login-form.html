@@ -1,0 +1,49 @@
+<section>
+  <form (submit)="getUser(username.value); $event.preventDefault()">
+    <h1>Login</h1>
+
+    <div class="username-form">
+      <p
+        class="error-text"
+        [hidden]="!usernameControl.invalid || !usernameControl.touched"
+      >
+        Must enter a username
+      </p>
+      <p class="error-text" [hidden]="!userFound">
+        User not found, Please create an account
+      </p>
+      <p class="error-text" [hidden]="!userAlreadyExists">
+        User already has an account, Please Login
+      </p>
+      <div class="row-container">
+        <input
+          type="text"
+          placeholder="Username"
+          [formControl]="usernameControl"
+          #username
+        />
+        <button
+          class="login-button"
+          type="button"
+          (click)="getUser(username.value)"
+        >
+          <img src="/icons/login.svg" />
+        </button>
+      </div>
+    </div>
+
+    <div class="divider">
+      <hr />
+      or
+      <hr />
+    </div>
+
+    <button class="create-button" type="button" (click)="createUser(username.value)">
+      Create Account
+    </button>
+
+    <button class="browse-button" type="button" routerLink="/browse">
+      Browse as Guest
+    </button>
+  </form>
+</section>

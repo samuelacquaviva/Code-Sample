@@ -1,0 +1,85 @@
+form {
+  background-color: white;
+  color: #819a91;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  border-radius: 10px;
+  padding: 25px;
+  padding-bottom: 40px;
+  width: 275px;
+}
+
+h1 {
+  margin-bottom: 50px;
+}
+
+.error-text {
+  color: red;
+  font-size: small;
+  margin-bottom: 4px;
+}
+
+.username-form {
+  width: 100%;
+}
+
+.row-container {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  border: solid 2px #819a91;
+  border-radius: 8px;
+  width: 100%;
+  height: 36px;
+  padding: 0px 10px;
+}
+
+.login-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #819a91;
+  border: none;
+  border-radius: 8px;
+  padding: 4px;
+  width: 40px;
+  cursor: pointer;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 1rem;
+  font-weight: 600;
+}
+
+hr {
+  flex: 1;
+  border: none;
+  height: 3px;
+  background-color: #819a91;
+}
+
+.create-button {
+  background-color: #819a91;
+}
+
+.browse-button {
+  background-color: #a7c1a8;
+}
+
+button {
+  width: 100%;
+  height: 40px;
+  border: none;
+  border-radius: 8px;
+  color: #eeefe0;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+}

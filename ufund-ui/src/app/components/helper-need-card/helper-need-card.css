@@ -1,0 +1,75 @@
+.container {
+  display: flex;
+  flex-direction: column;
+}
+
+.helper-bottom-bar {
+  background-color: #a7c1a8;
+  position: relative;
+  bottom: 10px;
+  padding: 0px 18px;
+  border-radius: 0px 0px 8px 8px;
+}
+
+form {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 60px;
+}
+
+input {
+  flex: 1;
+  height: 35px;
+  background-color: transparent;
+  padding-left: 10px;
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
+  border-top-style: solid;
+  border-left-style: solid;
+  border-right: none;
+  border-color: #eeefe0;
+  color: #eeefe0;
+  font-size: medium;
+  font-weight: bold;
+}
+
+button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  width: 39px;
+  height: 39px;
+}
+
+.add-button {
+  background-color: #eeefe0;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+
+.delete-button {
+  background-color: #d79696;
+  border-radius: 4px;
+}
+
+.amount-funded {
+  color: #eeefe0;
+  font-size: medium;
+  font-weight: 600;
+}
+
+img {
+  width: 28px;
+  height: 28px;
+  fill: #a7c1a8;
+}
+
+.in-cart-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 60px;
+}

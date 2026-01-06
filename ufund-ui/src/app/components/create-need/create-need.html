@@ -1,0 +1,82 @@
+<modal #createNeedModal>
+  <!-- Modal Toggle Button -->
+  <button
+    modal-toggle-button
+    class="add-button"
+    type="button"
+    (click)="createNeedModal.toggleModal()"
+  >
+    <img class="add-icon" src="/icons/plus.svg" />
+  </button>
+
+  <div class="modal-container">
+    <!-- Modal Title -->
+    <h1 class="modal-title">Create Need</h1>
+
+    <!-- Modal Form -->
+    <form [formGroup]="createNeedForm">
+      <!-- Name Field -->
+      <label>Name</label>
+      <input formControlName="name" #name />
+      <p
+        class="error-text"
+        *ngIf="createNeedForm.get('name')?.invalid && createNeedForm.get('name')?.touched"
+      >
+        Field must not be empty
+      </p>
+      <p class="error-text" [hidden]="!needNameTaken">
+        The name has already been taken
+      </p>
+
+      <!-- Type Field -->
+      <label>Type</label>
+      <select name="type" formControlName="type" #needType>
+        <option value="" disabled>Type</option>
+        <option *ngFor="let key of needTypes" [value]="key">
+          {{ key | titlecase }}
+        </option>
+      </select>
+      <p
+        class="error-text"
+        *ngIf="createNeedForm.get('type')?.invalid && createNeedForm.get('type')?.touched"
+      >
+        Must select a type
+      </p>
+
+      <!-- Accumulated Field -->
+      <label>Accumulated</label>
+      <input type="number" formControlName="accumulated" #accumulated />
+      <p
+        class="error-text"
+        *ngIf="createNeedForm.get('accumulated')?.invalid && createNeedForm.get('accumulated')?.touched"
+      >
+        Must be a dollar amount
+      </p>
+
+      <!-- Goal Field -->
+      <label>Goal</label>
+      <input type="number" formControlName="goal" value="0" #goal />
+      <p
+        class="error-text"
+        *ngIf="createNeedForm.get('goal')?.invalid && createNeedForm.get('goal')?.touched"
+      >
+        Must be a dollar amount
+      </p>
+    </form>
+
+    <!-- Modal Footer -->
+    <div class="modal-footer">
+      <button
+        class="create-button"
+        (click)="handelCreateNeed(name.value, needType.value, accumulated.valueAsNumber, goal.valueAsNumber)"
+        [disabled]="!createNeedForm.valid"
+      >
+        Create
+      </button>
+
+      <button class="cancel-button" (click)="createNeedModal.toggleModal()">
+        Cancel
+      </button>
+    </div>
+  </div>
+</modal>

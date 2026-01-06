@@ -1,0 +1,18 @@
+<section class="checkout-container">
+  <h1>Checkout</h1>
+  <hr class="divider" />
+  <div class="need-list">
+    <cart-item
+      *ngFor="let need of basket"
+      [need]="need"
+      (loadBasket)="loadBasket()"
+    />
+  </div>
+
+  <div class="checkout-footer">
+    <button class="checkout-button" type="button" (click)="checkout()">
+      Checkout
+      <img class="plus-img" src="/icons/shopping_cart.svg" />
+    </button>
+  </div>
+</section>

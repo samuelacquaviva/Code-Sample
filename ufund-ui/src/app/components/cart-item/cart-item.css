@@ -1,0 +1,64 @@
+.cart-item-container {
+  display: flex;
+  flex-direction: column;
+  width: auto;
+  margin: 0px 50px;
+  margin-top: 50px;
+}
+
+.need-container {
+  width: 800px;
+}
+
+.content-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+}
+
+.text-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.need-name {
+  font-size: 20px;
+  font-weight: 800;
+  color: white;
+}
+
+.need-goal {
+  font-weight: 600;
+  color: #819a91;
+}
+
+.right-content {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+  color: #819a91;
+  gap: 18px;
+}
+
+.delete-button {
+  background-color: #d79696;
+  width: 42px;
+  height: 42px;
+  padding: 2px;
+  border-radius: 8px;
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-self: end;
+  align-items: center;
+  cursor: pointer;
+}
+
+.item-divider {
+  background-color: #819a91;
+  height: 1px;
+  border: none;
+  margin-top: 20px;
+}

@@ -1,0 +1,17 @@
+.container {
+  display: flex;  
+  flex-direction: column;
+}
+
+.admin-bottom-bar {
+  display: flex;
+  align-items: center;
+  background-color: #819a91;
+  height: 54px;
+  position: relative;
+  bottom: 10px;
+  border-radius: 0px 0px 8px 8px;
+  padding: 0px 18px;
+  gap: 20px;
+  justify-content: end;
+}

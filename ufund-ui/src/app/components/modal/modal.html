@@ -1,0 +1,9 @@
+<ng-content select="[modal-toggle-button]"></ng-content>
+
+@if (isModalOpen) {
+<div class="modal">
+  <div class="modal-content">
+    <ng-content></ng-content>
+  </div>
+</div>
+}

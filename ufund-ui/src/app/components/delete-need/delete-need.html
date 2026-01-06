@@ -1,0 +1,43 @@
+<!-- Delete Need Modal -->
+<modal #deleteNeedModal>
+  <!-- Delete Need Modal Toggler -->
+  <button
+    modal-toggle-button
+    class="delete-button"
+    type="button"
+    (click)="deleteNeedModal.toggleModal()"
+  >
+    <img src="/icons/delete.svg" />
+  </button>
+
+  <!-- Modal -->
+  <div class="delete-modal-container">
+    <div class="alert-container">
+      <img class="alert-svg" src="/icons/alert.svg" />
+    </div>
+
+    <!-- Modal Title -->
+    <h1 #modalTitle class="delete-need-title">Are you sure?</h1>
+
+    <p>
+      This action cannot be undone. Are you sure you want to continue deleting
+      the need?
+    </p>
+
+    <button
+      class="confirm-button delete-modal-button"
+      type="button"
+      (click)="handleDeleteNeed(need().name)"
+    >
+      Delete
+    </button>
+
+    <button
+      class="cancel-delete-button delete-modal-button"
+      type="button"
+      (click)="deleteNeedModal.toggleModal()"
+    >
+      Cancel
+    </button>
+  </div>
+</modal>

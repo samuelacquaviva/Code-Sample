@@ -1,0 +1,12 @@
+.scroll-box {
+  overflow: auto;
+  height: calc(95vh - 238px);
+}
+
+.need-list {
+  display: grid;
+  padding: 0px 15px;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 50px;
+}
+

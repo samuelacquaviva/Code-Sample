@@ -1,0 +1,28 @@
+<section class="container">
+  <!-- Need Card -->
+  <need-card [need]="need()" />
+
+  <!-- Helper Side Bar -->
+  <div class="helper-bottom-bar">
+    <div *ngIf="!isInCart(need().name); else inCart">
+      <form
+        (submit)="addToCart(need().name, amount.value); $event.preventDefault()"
+      >
+        <input type="number" step="0.01" min="0" #amount />
+
+        <button class="add-button">
+          <img src="/icons/add-cart.svg" />
+        </button>
+      </form>
+    </div>
+
+    <ng-template #inCart>
+      <div class="in-cart-container">
+        <p class="amount-funded">In cart: ${{getAmountFunded(need().name)}}</p>
+        <button class="delete-button" (click)="removeFromCart(need().name)">
+          <img src="/icons/delete.svg" />
+        </button>
+      </div>
+    </ng-template>
+  </div>
+</section>

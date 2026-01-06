@@ -1,0 +1,23 @@
+.admin-bar {
+  background-color: #819a91;
+  color: #eeefe0;
+  display: flex;
+  align-items: center;
+  padding: 0 28px;
+  height: 68px;
+  border-radius: 12px;
+  justify-content: space-between;
+  gap: 20px
+}
+
+.admin-control-container {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+@media screen and (max-width: 620px) {
+  .admin-bar-title {
+    font-size: medium;
+  }
+}
